@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Manisha<br><br>🚀 I’m currently working on  <br>• Building beginner-friendly AI & ML projects  <br>• Exploring OpenCV & MediaPipe for gesture-based systems  <br>• Creating meaningful projects that solve real problems, not just demos  <br><br>🤝 I’m looking to collaborate on  <br>• AI / ML beginner projects  <br>• Computer Vision & gesture recognition ideas  <br>• Hackathons, open-source, and impact-driven tech  <br><br>🌱 I’m currently learning  <br>• Python for AI & ML  <br>• Machine Learning fundamentals  <br>• Computer Vision (OpenCV, MediaPipe)  <br>• How to turn ideas into real, deployable projects  <br><br>💡 Ask me about  <br>• Starting AI/ML as a beginner  <br>• Project structuring & learning in public  <br>• Hackathon prep & student tech growth  <br><br>⚡ Fun fact  <br>• I don’t just learn tech, I build with purpose and curiosity
+Hi, I’m Manisha.<br><br>I’m currently working on building beginner-friendly AI and ML projects, with a growing focus on computer vision and gesture-based systems using OpenCV and MediaPipe. I enjoy turning ideas into practical projects that solve real problems rather than just demos.<br><br>I’m open to collaborating on AI/ML beginner projects, computer vision ideas, hackathons, and open-source initiatives where I can learn and contribute meaningfully.<br><br>Right now, I’m learning Python for AI and ML, machine learning fundamentals, and computer vision, while also improving how I design, structure, and deploy real-world projects.<br><br>Feel free to ask me about getting started with AI/ML as a beginner, project planning, or preparing for hackathons and student tech programs.<br><br>Fun fact: I learn best by building and experimenting.<br>
 
 
 ## 🌐 Socials:
@@ -20,5 +20,3 @@
 
 ---
 [![](https://visitcount.itsvg.in/api?id=manisha186&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
